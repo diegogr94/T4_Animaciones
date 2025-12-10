@@ -1,0 +1,129 @@
+:root {
+    
+    --primary: #2196f3;       
+    --secondary: #0a0a80;     
+    --accent: #a4aef3;       
+
+    --bg-body: #f4f4f4;       
+    --bg-white: #ffffff;      
+    --text-dark: #333333;     
+    --text-medium: #666666;   
+    --text-light: #ffffff;    
+    --footer-bg: #000000;     
+
+    --font-main: Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-main);
+    background-color: var(--bg-body);
+    overflow-x: hidden;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 10%;
+    background: var(--bg-white);
+}
+
+.hero-content h1 { 
+    font-size: 3rem; 
+    color: var(--text-dark); 
+    margin: 0; 
+}
+
+.hero-content p { 
+    font-size: 1.5rem; 
+    color: var(--text-medium); 
+}
+
+.hero-visual {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle, .square, .triangle {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    opacity: 0.8;
+}
+
+.circle {
+    background: var(--primary); 
+    border-radius: 50%;
+    top: 50px;
+    left: 50px;
+}
+
+.square {
+    background: var(--secondary); 
+    top: 50px;
+    right: 50px;
+}
+
+.triangle {
+    background: var(--accent); 
+    clip-path: polygon(50% 0, 0 100%, 100% 100%);
+    bottom: 50px;
+    left: 120px; 
+}
+
+.services { 
+    padding: 50px 20px; 
+    text-align: center; 
+}
+
+.card-container {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    margin-top: 50px;
+    align-items: center;
+}
+
+.card {
+    background: var(--bg-white);
+    padding: 30px;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-left: 5px solid var(--primary);
+}
+
+.cta {
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--text-dark);
+    color: var(--text-light);
+}
+
+.btn-cta {
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    background-color: var(--primary);
+    color: var(--text-light);
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.footer {
+    padding: 20px;
+    text-align: center;
+    background-color: var(--footer-bg);
+    color: var(--text-light);
+    opacity: 0;
+}
